@@ -1,0 +1,6 @@
+{
+  "name": "AttitudePlot",
+  "description": "6DOF OpenStreetMap telemetry and pilot instrumentation replay dashboard with timestamped CSV playback, pause and continue controls, and live unit conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
